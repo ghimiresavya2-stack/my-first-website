@@ -11,3 +11,4 @@ This is my first HTML website project.
 - `css/` – Stylesheets
 - `images/` – Image assets
 - `js/` – JavaScript files
+- 'about.html/'-html code
